@@ -5,7 +5,7 @@
     "": {
       "name": "ts-bun-template",
       "dependencies": {
-        "@earendil-works/pi-schema": "1.7.0",
+        "@earendil-works/pi-schema": "1.10.0",
         "yaml": "^2.9.1",
       },
       "devDependencies": {
@@ -102,7 +102,7 @@
 
     "@earendil-works/pi-mcp": ["@earendil-works/pi-mcp@1.8.0", "", { "dependencies": { "@earendil-works/pi-schema": "1.8.0", "cross-spawn": "7.1.2" } }, "sha512-s3vK0TvxuKoK5oWuQhui7XDjn9KA6CYJ1UVZXHMFrj6wISRZAJFnLfHMt7nVZIHbMeflspSOii/sbI2pa1M1yA=="],
 
-    "@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.7.0", "", {}, "sha512-skji4McLg9jum3NFWzFa/4QRGEZhMGnSi3QL8b9VljJkc/QopH2/BFuGKI+VcEwYzKGwsd0I8RzvXGnZGfGltQ=="],
+    "@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.10.0", "", {}, "sha512-G3moKAoiX9rrv6OXdT4JFyOuzJB7rqbqWE2iYFS+gu0brg+vttdL3iitEoTqztcmPBVMHwtmCSt0fDE1f7WCBQ=="],
 
     "@earendil-works/pi-telemetry": ["@earendil-works/pi-telemetry@1.8.0", "", {}, "sha512-jqDSA1DXSS7zBdXQGZENjqbs9aG0ph4uqjuCzcYqPmYBUJiAontFUvjTH44MCb4TdHrf4JsjAg+v5Jh6MSDTjA=="],
 
