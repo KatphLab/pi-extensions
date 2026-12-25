@@ -5,7 +5,7 @@
     "": {
       "name": "ts-bun-template",
       "dependencies": {
-        "@earendil-works/pi-schema": "1.10.0",
+        "@earendil-works/pi-schema": "1.11.0",
         "yaml": "^2.9.1",
       },
       "devDependencies": {
@@ -102,7 +102,7 @@
 
     "@earendil-works/pi-mcp": ["@earendil-works/pi-mcp@1.10.0", "", { "dependencies": { "@earendil-works/pi-schema": "1.10.0", "cross-spawn": "7.1.2" } }, "sha512-GI0f3pUrA1i2wk3kVlMslHeRwc+euBygW2EiZTWrUxRdRxgVZUSy4Z8sq87YwDpzYnUd0y22Atmm9ZGvzQJyVA=="],
 
-    "@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.10.0", "", {}, "sha512-G3moKAoiX9rrv6OXdT4JFyOuzJB7rqbqWE2iYFS+gu0brg+vttdL3iitEoTqztcmPBVMHwtmCSt0fDE1f7WCBQ=="],
+    "@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.11.0", "", {}, "sha512-x2wQrUxVFrieosCDYMOIgZ7OABBbVVTjnpA4nl68yqAiiYE8vY6MwHEzP4kDwBBirbui1EijceexZCqbrit6XA=="],
 
     "@earendil-works/pi-telemetry": ["@earendil-works/pi-telemetry@1.10.0", "", {}, "sha512-70R8gy/oSRns1e58w1JJQiQjOtWcUdd7+uw5JJmtwRXkPZRsQGsJsmrZVs2qzlzadUKv8eNS9H7E4odUTXIqHw=="],
 
@@ -726,7 +726,15 @@
 
     "@aws-sdk/nested-clients/@smithy/node-http-handler": ["@smithy/node-http-handler@4.14.1", "", { "dependencies": { "@smithy/core": "^3.38.1", "@smithy/types": "^4.19.0", "tslib": "^2.6.2" } }, "sha512-/T6E1jzCL0fErS9uq8JqES/5yYQQ4ppVmmYHwXw2nlov8KFzLb+3QqHR5iAun1BsuAB50IPxZliV8YMgghLwhA=="],
 
+    "@earendil-works/pi-agent-core/@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.10.0", "", {}, "sha512-G3moKAoiX9rrv6OXdT4JFyOuzJB7rqbqWE2iYFS+gu0brg+vttdL3iitEoTqztcmPBVMHwtmCSt0fDE1f7WCBQ=="],
+
+    "@earendil-works/pi-ai/@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.10.0", "", {}, "sha512-G3moKAoiX9rrv6OXdT4JFyOuzJB7rqbqWE2iYFS+gu0brg+vttdL3iitEoTqztcmPBVMHwtmCSt0fDE1f7WCBQ=="],
+
+    "@earendil-works/pi-coding-agent/@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.10.0", "", {}, "sha512-G3moKAoiX9rrv6OXdT4JFyOuzJB7rqbqWE2iYFS+gu0brg+vttdL3iitEoTqztcmPBVMHwtmCSt0fDE1f7WCBQ=="],
+
     "@earendil-works/pi-coding-agent/yaml": ["yaml@2.9.0", "", { "bin": { "yaml": "bin.mjs" } }, "sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA=="],
+
+    "@earendil-works/pi-mcp/@earendil-works/pi-schema": ["@earendil-works/pi-schema@1.10.0", "", {}, "sha512-G3moKAoiX9rrv6OXdT4JFyOuzJB7rqbqWE2iYFS+gu0brg+vttdL3iitEoTqztcmPBVMHwtmCSt0fDE1f7WCBQ=="],
 
     "danger/chalk": ["chalk@4.1.2", "", { "dependencies": { "ansi-styles": "^4.1.0", "supports-color": "^7.1.0" } }, "sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA=="],
 
